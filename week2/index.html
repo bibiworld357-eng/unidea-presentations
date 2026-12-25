@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UNITDEA — Результаты 2 недели</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Onest:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">UNITDEA</a>
+    <nav class="site-nav">
+      <a href="#report">Отчёт</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#characters">Персонажи</a>
+      <a href="#week">Неделя</a>
+      <a href="#cta">Контакт</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 01 HERO -->
+  <section class="hero" id="report">
+    <div class="container">
+      <div class="hero-top">
+        <div class="hero-left">
+          <p class="section-tag reveal">[ 01 ] — ОТЧЁТ</p>
+          <h1 class="hero-title reveal">Результаты<br><em>2 недели</em></h1>
+        </div>
+        <div class="hero-right">
+          <p class="lead reveal">Промышленное производство вертикального контента с помощью ИИ для маркетплейса handmade-товаров. За две недели собран полный цикл: от сценария и кейфреймов до озвучки, монтажа и финального ролика.</p>
+          <div class="metrics">
+            <div class="metric reveal">
+              <span class="metric-num">5</span>
+              <span class="metric-label">новых роликов</span>
+            </div>
+            <div class="metric reveal">
+              <span class="metric-num">~4:11</span>
+              <span class="metric-label">суммарный хронометраж</span>
+            </div>
+            <div class="metric reveal">
+              <span class="metric-num">9:16</span>
+              <span class="metric-label">вертикальный формат</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figure class="hero-media reveal">
+        <img src="assets/images/mila_hero.jpg" alt="Мила в своей комнате — кадр из производственного процесса">
+        <figcaption class="media-caption">Мила — ведущий персонаж проекта · её комната, рабочий стол</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 02 GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <p class="section-tag reveal">[ 02 ] — ГАЛЕРЕЯ 9:16</p>
+      <div class="gallery-head">
+        <h2 class="reveal">Ролики этой недели</h2>
+        <p class="section-note reveal">Эпизоды 2–6 · клик по карточке — полноэкранный просмотр. Стрелки ← → — переключение.</p>
+      </div>
+      <div class="video-grid" id="videoGrid"><!-- заполняется из app.js --></div>
+    </div>
+  </section>
+
+  <!-- 03 CHARACTERS -->
+  <section class="characters" id="characters">
+    <div class="container">
+      <p class="section-tag reveal">[ 03 ] — ПЕРСОНАЖИ</p>
+      <h2 class="reveal">Два параллельных трека</h2>
+      <div class="chars-grid">
+        <article class="char-card reveal">
+          <div class="char-media">
+            <img src="assets/images/mila_hands.jpg" alt="Руки Милы за работой над handmade-товаром">
+            <span class="char-badge char-badge--mila">Фотореализм</span>
+          </div>
+          <div class="char-body">
+            <h3>Мила</h3>
+            <p class="char-desc">25-летняя блогерша ручной работы. Комната в сканди-стиле, кремовый свитшот, красный маникюр. Ведёт серию распаковок и историй о товарах с marketplaces.</p>
+            <ul class="char-status">
+              <li><span class="dot dot--done"></span>5 эпизодов готовы (2–6)</li>
+              <li><span class="dot dot--done"></span>Постинг стартует в понедельник</li>
+              <li><span class="dot dot--progress"></span>3D-референсы и повышение качества</li>
+              <li><span class="dot dot--pending"></span>Средняя стоимость видео — данные в работе</li>
+            </ul>
+          </div>
+        </article>
+        <article class="char-card reveal">
+          <div class="char-media">
+            <img src="assets/images/businka_card.jpg" alt="Бусинка за работой в своей мастерской">
+            <span class="char-badge char-badge--businka">Claymation</span>
+          </div>
+          <div class="char-body">
+            <h3>Бусинка</h3>
+            <p class="char-desc">Пластилиновый персонаж в миниатюрной мастерской. Производство покадровой анимацией: распаковки, процесс сборки, готовый результат.</p>
+            <ul class="char-status">
+              <li><span class="dot dot--done"></span>Концепт и референсы готовы</li>
+              <li><span class="dot dot--done"></span>2 видео готовы к публикации (пн / вт)</li>
+              <li><span class="dot dot--progress"></span>Разработка следующих эпизодов</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 WEEK PLAN -->
+  <section class="week" id="week">
+    <div class="container">
+      <p class="section-tag reveal">[ 04 ] — ПЛАН НЕДЕЛИ</p>
+      <div class="week-head">
+        <h2 class="reveal">Следующая неделя</h2>
+        <p class="section-note reveal">Публикация — 1 единица в день на каждого персонажа. Площадки: <span class="tag-pending">TBD — по итогам созвона</span>. Фокус на вертикальном формате 9:16.</p>
+      </div>
+
+      <div class="week-legend reveal">
+        <span class="legend-item"><i class="legend-line legend-line--mila"></i>Мила</span>
+        <span class="legend-item"><i class="legend-line legend-line--businka"></i>Бусинка</span>
+      </div>
+
+      <div class="week-grid" id="weekGrid"><!-- заполняется из app.js --></div>
+    </div>
+  </section>
+
+  <!-- 05 CTA -->
+  <section class="cta" id="cta">
+    <div class="container cta-inner">
+      <p class="section-tag reveal">[ 05 ] — СЛЕДУЮЩИЙ ШАГ</p>
+      <h2 class="reveal">Согласовать площадки<br>и начать постинг</h2>
+      <p class="lead reveal">Нужно утвердить список соцсетей и открыть аккаунты. Контент готов — неделя за неделей производственный цикл уже отлажен.</p>
+      <div class="cta-actions reveal">
+        <a class="cta-btn" href="#cta">Обсудить регистрацию<i class="arrow">→</i></a>
+        <span class="cta-status">ОЖИДАЕТ СОГЛАСОВАНИЯ</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>UNITDEA · AI Content Production</span>
+    <span>Результаты 2 недели · 2026</span>
+  </div>
+</footer>
+
+<!-- Fullscreen player -->
+<div class="player" id="player" aria-hidden="true">
+  <div class="player-backdrop" data-close></div>
+  <div class="player-panel">
+    <div class="player-top">
+      <span class="player-counter" id="playerCounter">01 / 05</span>
+      <span class="player-title" id="playerTitle"></span>
+      <button class="player-close" id="playerClose" aria-label="Закрыть">×</button>
+    </div>
+    <div class="player-stage">
+      <button class="player-nav player-nav--prev" id="playerPrev" aria-label="Предыдущий ролик">←</button>
+      <video id="playerVideo" playsinline preload="metadata"></video>
+      <button class="player-nav player-nav--next" id="playerNext" aria-label="Следующий ролик">→</button>
+    </div>
+    <div class="player-progress"><div class="player-progress-bar" id="playerProgress"></div></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
