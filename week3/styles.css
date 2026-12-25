@@ -415,6 +415,79 @@ h2 { font-size: clamp(2rem, 3.2vw, 2.75rem); }
   border-block: 1px solid var(--border);
 }
 
+/* ---------- total views ---------- */
+.total {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-surface) 100%);
+}
+.total-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(8px, 3vw, 40px);
+  padding-block: 24px;
+}
+.total-char {
+  width: clamp(140px, 18vw, 260px);
+  animation: floaty 4.5s var(--ease) infinite;
+}
+.total-char--mia { animation-delay: 1.2s; }
+.total-center {
+  text-align: center;
+  flex: 1;
+  max-width: 560px;
+}
+.total-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+.total-num {
+  font-family: var(--font-display);
+  font-size: clamp(5rem, 12vw, 10rem);
+  font-weight: 600;
+  line-height: 0.95;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+  background: linear-gradient(120deg, var(--accent) 20%, var(--accent-hover) 80%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.total-note {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-top: 14px;
+}
+@keyframes floaty {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .total-center.is-visible .total-num {
+    animation: pop 0.9s var(--ease) 0.2s both;
+  }
+}
+@keyframes pop {
+  0% { transform: scale(0.72); opacity: 0; }
+  60% { transform: scale(1.06); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@media (max-width: 767px) {
+  .total-stage { flex-wrap: wrap; gap: 12px; }
+  .total-char { width: 30vw; order: 0; }
+  .total-center { order: 3; flex: 1 1 100%; }
+}
+
 /* ---------- compare ---------- */
 .compare-grid {
   display: grid;
