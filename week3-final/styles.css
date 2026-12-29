@@ -427,6 +427,20 @@ h2 { font-size: clamp(2rem, 3.2vw, 2.75rem); margin-bottom: 36px; }
 .conclusions-list b { font-weight: 500; }
 
 /* ---------- plans ---------- */
+.ny-figure { margin: 0 0 48px; }
+.ny-figure img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-img);
+}
+.ny-figure .media-caption {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-align: center;
+  padding-top: 12px;
+  letter-spacing: 0.04em;
+}
 .plans-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
